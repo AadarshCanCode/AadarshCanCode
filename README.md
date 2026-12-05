@@ -52,7 +52,3 @@ I build LLM pipelines, backend systems and the cloud infrastructure they run on.
 
 ---
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=AadarshCanCode&show_icons=true&hide_border=true&theme=transparent)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AadarshCanCode&layout=compact&hide_border=true&theme=transparent)
-
-<img src="https://raw.githubusercontent.com/AadarshCanCode/AadarshCanCode/main/pacman-contributions.svg" alt="Contribution activity" />
